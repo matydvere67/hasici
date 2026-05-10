@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: linear-gradient(90deg,#8b0000,#ff1a1a);
+  padding: 30px;
+  text-align: center;
+}
+
+.container {
+  width: 95%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.podium {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.podium-card {
+  background: #1d1d1d;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.first {
+  border: 3px solid gold;
+}
+
+.second {
+  border: 3px solid silver;
+}
+
+.third {
+  border: 3px solid #cd7f32;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #333;
+  text-align: center;
+}
+
+th {
+  background: #b30000;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.running {
+  background: #00bfff;
+  color: black;
+}
+
+.finished {
+  background: #00cc66;
+  color: black;
+}
+
+.ready {
+  background: orange;
+  color: black;
+}
+
+.waiting {
+  background: #555;
+}
+
+.login {
+  width: 300px;
+  margin: 100px auto;
+  background: #1d1d1d;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px 20px;
+  background: #b30000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.admin-card {
+  background: #1d1d1d;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 15px;
+}

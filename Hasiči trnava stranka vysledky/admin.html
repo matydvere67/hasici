@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login" id="loginBox">
+  <h2>🔒 Admin Login</h2>
+
+  <input type="password" id="password" placeholder="Heslo">
+
+  <button onclick="login()">Přihlásit</button>
+</div>
+
+<div class="container hidden" id="adminPanel">
+
+  <h1>🚒 Admin Panel</h1>
+
+  <div class="form">
+    <input type="text" id="team" placeholder="Tým">
+    <input type="text" id="time" placeholder="Čas">
+
+    <select id="status">
+      <option>Neběželi</option>
+      <option>Připravují se</option>
+      <option>Právě běží</option>
+      <option>Dokončili</option>
+    </select>
+
+    <button onclick="addTeam()">Přidat tým</button>
+  </div>
+
+  <div id="adminTeams"></div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
